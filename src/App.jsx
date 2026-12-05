@@ -5,6 +5,7 @@ import {
   Heart, LayoutDashboard, MoreHorizontal, Plus, Search, Settings, Sparkles,
   Target, TrendingUp, Trophy, Waves, X, Zap,
 } from 'lucide-react'
+import { Analytics } from '@vercel/analytics/react'
 
 const initialWorkouts = [
   { name: 'Upper body strength', type: 'Strength training', duration: '45 min', calories: 320, icon: Dumbbell, color: 'lime', time: '8:30 AM' },
@@ -141,6 +142,7 @@ export default function App() {
       </main>
       {notice && <div className="toast" role="status"><span className="toast-check"><Check size={14}/></span>{notice}<button onClick={() => setNotice('')} aria-label="Dismiss"><X size={15}/></button></div>}
       {showModal && <AddWorkoutModal onClose={() => setShowModal(false)} onAdd={addWorkout}/>}
+      <Analytics />
     </div>
   )
 }
