@@ -1,0 +1,3 @@
+# Keep personal fitness data and local secrets out of Git.
+server/data/
+.env
