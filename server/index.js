@@ -12,7 +12,7 @@ const port = Number(process.env.PORT) || 3001
 
 mkdirSync(dataDir, { recursive: true })
 if (!existsSync(dataPath)) {
-  writeFileSync(dataPath, JSON.stringify({ profile: { name: 'Your name' }, days: {} }, null, 2))
+  writeFileSync(dataPath, JSON.stringify({ profile: { name: 'Ankush' }, days: {} }, null, 2))
 }
 
 function readStore() {
